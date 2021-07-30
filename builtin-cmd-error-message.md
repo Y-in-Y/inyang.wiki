@@ -44,7 +44,7 @@ bash: ei: No such file or directory
 ```
 > **shell name: argument: No such file or directory**
 
-### 3-3. redirection 자체가 잘못된 경우???
+### 3-3. redirection 자체가 잘못된 경우
 ```
 bash-3.2$ hi ><
 bash: syntax error near unexpected token `<'
@@ -54,11 +54,7 @@ bash: syntax error near unexpected token `<'
 
 bash-3.2$ echo hi > <
 bash: syntax error near unexpected token `<'
-```
-> **shell name: syntax error near unexpected token '??????'**
 
-3-4 
-```
 bash-3.2$ ><
 bash: syntax error near unexpected token `<'
 
@@ -71,7 +67,7 @@ bash: syntax error near unexpected token `newline'
 bash-3.2$ < >
 bash: syntax error near unexpected token `>'
 ```
-> 꺽쇠와 스페이스의 차이... very bad veryveryvery bad
+> 명령어 유무 관계 없이 꺽쇠와 스페이스의 차이... very bad veryveryvery bad
 ***
 ## 2. env (환경변수)
 ### 1-1. 명령어는 맞는데 argument가 잘못인 경우 (env)
