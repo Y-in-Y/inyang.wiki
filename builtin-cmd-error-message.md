@@ -20,7 +20,7 @@ bash: cd: asv: No such file or directory
 ```
 > **shell name: command: argument: No such file or directory**
 
-### 3. redirection 위치가 없는 경우
+### 3-1. redirection 위치를 주지 않은 경우
 
 ```
 bash-3.2$ hi <
@@ -36,6 +36,13 @@ bash-3.2$ hi <<
 bash: syntax error near unexpected token `newline'
 ```
 > **shell name: syntax error near unexpected token 'newline'** ; 
+
+### 3-2. redirection 위치가 잘못된 경우
+```
+bash-3.2$ hi < ei
+bash: ei: No such file or directory
+```
+> **shell name: argument: No such file or directory**
 
 ***
 ## 2. env (환경변수)
