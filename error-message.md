@@ -6,7 +6,7 @@
 bash-3.2$ lo
 bash: lo: command not found
 ```
--> 잘못된 명령어가 들어왔을 경우 **shell name: command: command not found** ; 
+-> 잘못된 명령어가 들어왔을 경우 **shell name: command: command not found** ; </b>
 ```
 bash-3.2$ $?
 bash: 0: command not found
