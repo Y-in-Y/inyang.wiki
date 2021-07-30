@@ -48,6 +48,9 @@ bash: ei: No such file or directory
 ```
 bash-3.2$ hi ><
 bash: syntax error near unexpected token `<'
+
+bash-3.2$ hi > <
+bash: syntax error near unexpected token `<'
 ```
 > **shell name: syntax error near unexpected token '??????'**
 ***
