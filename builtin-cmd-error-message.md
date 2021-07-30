@@ -61,10 +61,17 @@ bash: syntax error near unexpected token `<'
 ```
 bash-3.2$ ><
 bash: syntax error near unexpected token `<'
+
+bash-3.2$ > <
+bash: syntax error near unexpected token `<'
+
 bash-3.2$ <>
 bash: syntax error near unexpected token `newline'
+
+bash-3.2$ < >
+bash: syntax error near unexpected token `>'
 ```
-> 무조건 우꺽쇠 우선 기준
+> 꺽쇠와 스페이스의 차이... very bad veryveryvery bad
 ***
 ## 2. env (환경변수)
 ### 1-1. 명령어는 맞는데 argument가 잘못인 경우 (env)
