@@ -35,7 +35,7 @@ bash: syntax error near unexpected token `newline'
 bash-3.2$ hi <<
 bash: syntax error near unexpected token `newline'
 ```
-> **shell name: syntax error near unexpected token 'newline'** ; 
+> **shell name: syntax error near unexpected token 'newline'** 
 
 ### 3-2. redirection 위치가 잘못된 경우
 ```
