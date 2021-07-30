@@ -35,7 +35,7 @@ bash: syntax error near unexpected token `newline'
 bash-3.2$ hi <<
 bash: syntax error near unexpected token `newline'
 ```
--> **shell name: syntax error near unexpected token 'newline'** ; 
+> **shell name: syntax error near unexpected token 'newline'** ; 
 
 ***
 ## 2. env (환경변수)
